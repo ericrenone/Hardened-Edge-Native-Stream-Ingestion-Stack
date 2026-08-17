@@ -967,16 +967,3 @@ Total: ~20 FTE + contractors
 
 ---
 
-## Document Control
-
-| Version | Date | Author | Status |
-|---------|------|--------|--------|
-| 1.0 | August 2026 | ERI Labs / Emergent Reality Intelligence | Draft for Internal Review |
-| 1.1 | August 15, 2026 | CTO + Hardware Team | Technical Review Passed |
-| 2.0 | September 2026 | ERI Labs | Executive Approval Pending |
-
----
-
-**Classification:** Internal — Confidential
-**Next Review:** December 2026
-**Circulation:** Hardware VP, CTO, CFO, General Counsel
